@@ -24,24 +24,19 @@ class Lion:public Animal
     public:
     void sound()
     {
-        cout<<"roaaarrrrrrrrrrrr"<<endl;
+        cout<<"tadban tadban millioon tillion dollar"<<endl;
     }
 };
 
 
 int main()
 {
-    Animal a;
-    Animal *ptr;
+    Animal *a;
     Cat c;
+    a=&c;
+    a->sound();
     Lion l;
-    ptr=&a;
-    a.sound();
-    ptr->sound();
-
-    ptr=&c;
-
-    ptr->sound();
-
+    a=&l;
+    a->sound();
     return 0;
 }
