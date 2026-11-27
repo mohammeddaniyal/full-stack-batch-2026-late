@@ -10,10 +10,7 @@ class Student
 
     // an empty constructor 
     // implicitly provided by compiler
-    Student()
-    {
-        
-    }
+    
     // default
     Student()
     {
@@ -27,6 +24,12 @@ class Student
         cout<<"Constructor got called"<<endl;
         this->age=age;
         this->name=name;
+    }
+    // Copy Constructor
+    Student(Student &other)
+    {
+        this->age=other.age;
+        this->name=other.name;
     }
 
     void setAge(int age)
@@ -51,9 +54,11 @@ class Student
 int main()
 {
     Student d(38,"Sikandar");
-   cout<<"Hello"<<endl;
-    cout<<d.getAge()<<endl;
-    cout<<d.getName()<<endl;
+
+    Student s(d);
+    cout<<"Hello"<<endl;
+    cout<<s.getAge()<<endl;
+    cout<<s.getName()<<endl;
 
     return 0;
 }
