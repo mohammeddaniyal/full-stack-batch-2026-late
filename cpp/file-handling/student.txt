@@ -1,0 +1,6 @@
+Aman
+70
+Name: Ali
+Marks: 90
+Name: Divya
+Marks: 99
